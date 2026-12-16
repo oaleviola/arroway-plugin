@@ -22,11 +22,11 @@ claude plugin install arroway@arroway
 
 Nothing to paste, and no separate connector to install: the package carries the connection to Arroway's own address. It starts signed out, so sign in once. In Claude Code, run `/mcp`, choose `plugin:arroway:arroway` and follow the sign-in in the browser. Approve the connection as yourself, and the memory your assistant writes from then on carries your name. Until you sign in, Arroway's tools do not appear and nothing is read or recorded. If Arroway is already connected to your Claude account as a connector and its tools already show up, you can skip this step.
 
-### Cursor
+### Grok Build
 
-Add `https://github.com/oaleviola/arroway-plugin` as a plugin marketplace in Cursor, then install **arroway** from the plugin list.
+Add `https://github.com/oaleviola/arroway-plugin` as a plugin marketplace in Grok Build, then install **arroway** from the plugin list.
 
-Nothing to paste here: the Cursor package carries Arroway's own address and signs you in through the browser the first time it needs you. Approve the connection as yourself, and the memory your assistant writes from then on carries your name.
+Nothing to paste here: the Grok Build package carries Arroway's own address and signs you in through the browser the first time it needs you. Approve the connection as yourself, and the memory your assistant writes from then on carries your name.
 
 ### Claude in the browser or on your phone
 
@@ -86,7 +86,7 @@ Screens from a demo account with sample data.
 - `plugin/skills/` — the working protocol: read before acting, record when a task ends, hand work forward when you stop
 - `plugin/hooks/` — the gates that ask for those two moments instead of only describing them, and for a check of the text before something is published for other people
 - `plugin/.mcp.json` — the Claude Code connection, which uses Arroway's own address; identity comes from signing in
-- `plugin/.cursor-plugin/`, `plugin/cursor-mcp.json`, `plugin/hooks/cursor-hooks.json` — the same package as Cursor reads it: its own manifest and hook format, Arroway's own address, no link to paste
+- `plugin/.cursor-plugin/`, `plugin/cursor-mcp.json`, `plugin/hooks/cursor-hooks.json` — the same package as Grok Build reads it: its own manifest and hook format, Arroway's own address, no link to paste
 - `plugin/assets/` — icons and wordmarks
 
 ## Permission requests
@@ -129,11 +129,11 @@ claude plugin install arroway@arroway
 
 No hay nada que pegar, ni un conector aparte que instalar: el paquete lleva la conexión con la dirección de Arroway. Empieza sin sesión iniciada, así que entra una sola vez. En Claude Code, ejecuta `/mcp`, elige `plugin:arroway:arroway` y sigue el inicio de sesión en el navegador. Aprueba la conexión en tu propio nombre, y la memoria que tu asistente escriba desde entonces lleva tu nombre. Hasta que entres, las herramientas de Arroway no aparecen y no se lee ni se registra nada. Si Arroway ya está conectada a tu cuenta de Claude como conector y sus herramientas ya aparecen, puedes saltarte este paso.
 
-#### Cursor
+#### Grok Build
 
-Añade `https://github.com/oaleviola/arroway-plugin` como marketplace de plugins en Cursor y luego instala **arroway** desde la lista de plugins.
+Añade `https://github.com/oaleviola/arroway-plugin` como marketplace de plugins en Grok Build y luego instala **arroway** desde la lista de plugins.
 
-Aquí tampoco hay nada que pegar: el paquete de Cursor lleva la dirección de Arroway y te hace entrar por el navegador la primera vez que te necesita. Aprueba la conexión en tu propio nombre, y la memoria que tu asistente escriba desde entonces lleva tu nombre.
+Aquí tampoco hay nada que pegar: el paquete de Grok Build lleva la dirección de Arroway y te hace entrar por el navegador la primera vez que te necesita. Aprueba la conexión en tu propio nombre, y la memoria que tu asistente escriba desde entonces lleva tu nombre.
 
 #### Claude en el navegador o en el móvil
 
@@ -193,7 +193,7 @@ Pantallas de una cuenta de demostración con datos de ejemplo (la interfaz de la
 - `plugin/skills/` — el protocolo de trabajo: leer antes de actuar, registrar cuando una tarea termina, pasar el trabajo adelante cuando te detienes
 - `plugin/hooks/` — las compuertas que piden esos dos momentos, en vez de solo describirlos, y una revisión del texto antes de publicar algo para otras personas
 - `plugin/.mcp.json` — la conexión de Claude Code, que usa la dirección de Arroway; la identidad viene de entrar
-- `plugin/.cursor-plugin/`, `plugin/cursor-mcp.json`, `plugin/hooks/cursor-hooks.json` — el mismo paquete tal como lo lee Cursor: su propio manifiesto y su propio formato de hooks, la dirección de Arroway, ningún enlace que pegar
+- `plugin/.cursor-plugin/`, `plugin/cursor-mcp.json`, `plugin/hooks/cursor-hooks.json` — el mismo paquete tal como lo lee Grok Build: su propio manifiesto y su propio formato de hooks, la dirección de Arroway, ningún enlace que pegar
 - `plugin/assets/` — iconos y logotipos
 
 ### Pedidos de permiso
@@ -236,11 +236,11 @@ claude plugin install arroway@arroway
 
 Nada para colar, e nenhum conector separado para instalar: o pacote já traz a conexão com o endereço da própria Arroway. Ela começa sem login, então entre uma vez só. No Claude Code, rode `/mcp`, escolha `plugin:arroway:arroway` e siga o login no navegador. Aprove a conexão em seu próprio nome, e a memória que seu assistente escrever dali em diante leva o seu nome. Enquanto você não entrar, as ferramentas da Arroway não aparecem e nada é lido nem registrado. Se a Arroway já está conectada à sua conta do Claude como conector e as ferramentas dela já aparecem, você pode pular este passo.
 
-#### Cursor
+#### Grok Build
 
-Adicione `https://github.com/oaleviola/arroway-plugin` como marketplace de plugins no Cursor e depois instale o **arroway** pela lista de plugins.
+Adicione `https://github.com/oaleviola/arroway-plugin` como marketplace de plugins no Grok Build e depois instale o **arroway** pela lista de plugins.
 
-Aqui também não há nada para colar: o pacote do Cursor carrega o endereço da própria Arroway e faz você entrar pelo navegador na primeira vez que precisa. Aprove a conexão em seu próprio nome, e a memória que seu assistente escrever dali em diante leva o seu nome.
+Aqui também não há nada para colar: o pacote do Grok Build carrega o endereço da própria Arroway e faz você entrar pelo navegador na primeira vez que precisa. Aprove a conexão em seu próprio nome, e a memória que seu assistente escrever dali em diante leva o seu nome.
 
 #### Claude no navegador ou no celular
 
@@ -300,7 +300,7 @@ Telas de uma conta de demonstração com dados de exemplo (a interface dos print
 - `plugin/skills/` — o protocolo de trabalho: ler antes de agir, registrar quando uma tarefa termina, passar o trabalho adiante quando você para
 - `plugin/hooks/` — os portões que cobram esses dois momentos, em vez de só descrevê-los, e uma conferência do texto antes de publicar algo para outras pessoas
 - `plugin/.mcp.json` — a conexão do Claude Code, que usa o endereço da própria Arroway; a identidade vem de entrar
-- `plugin/.cursor-plugin/`, `plugin/cursor-mcp.json`, `plugin/hooks/cursor-hooks.json` — o mesmo pacote como o Cursor o lê: manifesto e formato de hooks próprios, o endereço da própria Arroway, nenhum link para colar
+- `plugin/.cursor-plugin/`, `plugin/cursor-mcp.json`, `plugin/hooks/cursor-hooks.json` — o mesmo pacote como o Grok Build o lê: manifesto e formato de hooks próprios, o endereço da própria Arroway, nenhum link para colar
 - `plugin/assets/` — ícones e logotipos
 
 ### Pedidos de permissão
@@ -344,11 +344,11 @@ claude plugin install arroway@arroway
 
 Rien à coller, et aucun connecteur séparé à installer : le paquet porte déjà la connexion vers l’adresse d’Arroway. Il démarre déconnecté, alors connectez-vous une seule fois. Dans Claude Code, lancez `/mcp`, choisissez `plugin:arroway:arroway` et suivez la connexion dans le navigateur. Approuvez la connexion en votre propre nom, et la mémoire que votre assistant écrira dès lors porte votre nom. Tant que vous ne vous êtes pas connecté·e, les outils d’Arroway n’apparaissent pas et rien n’est lu ni consigné. Si Arroway est déjà connectée à votre compte Claude comme connecteur et que ses outils apparaissent déjà, vous pouvez sauter cette étape.
 
-#### Cursor
+#### Grok Build
 
-Ajoutez `https://github.com/oaleviola/arroway-plugin` comme marketplace de plugins dans Cursor, puis installez **arroway** depuis la liste des plugins.
+Ajoutez `https://github.com/oaleviola/arroway-plugin` comme marketplace de plugins dans Grok Build, puis installez **arroway** depuis la liste des plugins.
 
-Ici non plus, rien à coller : le paquet de Cursor porte l’adresse d’Arroway et vous fait passer par le navigateur la première fois qu’il a besoin de vous. Approuvez la connexion en votre propre nom, et la mémoire que votre assistant écrira dès lors porte votre nom.
+Ici non plus, rien à coller : le paquet de Grok Build porte l’adresse d’Arroway et vous fait passer par le navigateur la première fois qu’il a besoin de vous. Approuvez la connexion en votre propre nom, et la mémoire que votre assistant écrira dès lors porte votre nom.
 
 #### Claude dans le navigateur ou sur mobile
 
@@ -408,7 +408,7 @@ Un exemple court : un assistant étudie un changement de prix et consigne une pr
 - `plugin/skills/` — le protocole de travail : lire avant d’agir, consigner quand une tâche se termine, passer le relais quand on s’arrête
 - `plugin/hooks/` — les verrous qui exigent ces deux moments au lieu de seulement les décrire, et une relecture du texte avant de publier quelque chose pour d’autres personnes
 - `plugin/.mcp.json` — la connexion de Claude Code, qui utilise l’adresse d’Arroway ; l’identité vient de la connexion
-- `plugin/.cursor-plugin/`, `plugin/cursor-mcp.json`, `plugin/hooks/cursor-hooks.json` — le même paquet tel que Cursor le lit : son propre manifeste et son propre format de hooks, l’adresse d’Arroway, aucun lien à coller
+- `plugin/.cursor-plugin/`, `plugin/cursor-mcp.json`, `plugin/hooks/cursor-hooks.json` — le même paquet tel que Grok Build le lit : son propre manifeste et son propre format de hooks, l’adresse d’Arroway, aucun lien à coller
 - `plugin/assets/` — icônes et logotypes
 
 ### Demandes d’autorisation

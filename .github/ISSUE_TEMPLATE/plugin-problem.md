@@ -10,7 +10,7 @@ This repository is a mirror: the fix is made at the source and reaches here when
 Para un problema de seguridad no abras un issue: mira SECURITY.md. / Para um problema de segurança, não abra uma issue: veja o SECURITY.md.
 -->
 
-**Where do you use Arroway?** (Claude Code, Cowork, Codex, Cursor, Gemini CLI)
+**Where do you use Arroway?** (Claude Code, Cowork, Codex, Grok Build, Gemini CLI)
 
 **Plugin version** (the `version` in `plugin/.claude-plugin/plugin.json`, or what your client shows)
 

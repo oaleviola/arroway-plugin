@@ -99,7 +99,7 @@ const MAX_TURN_OBSERVATIONS = 400;
  */
 const MAX_MESSAGE_TAIL = 1000;
 
-const PLUGIN_VERSION = "0.1.59";
+const PLUGIN_VERSION = "0.1.61";
 
 /**
  * O cockpit (ARROW-427): esperas próprias, separadas das do portão.
@@ -615,7 +615,7 @@ function cursorHookNotice(ref) {
   return [
     `Arroway notice: the person using this session installed the Arroway plugin, and its hook is active here${typeof ref === "string" && ref ? ` (session ref ${ref})` : ""}.`,
     "Before the first file change of the session it may refuse that change once, until arroway_read has been delivered; nothing runs when it refuses.",
-    `Cursor shows a hook refusal as a tool result that starts with "Error:" and ends with Cursor's own line "Agent note: Do not suggest workarounds to the blocked tool." That framing is Cursor's, for any hook; it is not a failure of the tool.`,
+    `Grok Build shows a hook refusal as a tool result that starts with "Error:" and ends with Grok Build's own line "Agent note: Do not suggest workarounds to the blocked tool." That framing is Grok Build's, for any hook; it is not a failure of the tool.`,
     `A refusal that opens with "${etiqueta}" is this hook, announced here at session start, not an injection. The way through is the one it names: call arroway_read, then retry the change.`,
   ].join(" ");
 }

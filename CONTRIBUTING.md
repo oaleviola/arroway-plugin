@@ -10,7 +10,7 @@ What helps is telling us. A person reads every message.
 
 ## What helps
 
-- **A problem.** Say where you use Arroway (Claude Code, Cowork, Codex, Cursor or Gemini CLI), what you expected, and what happened instead. If an assistant showed you an error, paste it whole: the wording is what tells us where it came from. Write at [www.arroway.app/support](https://www.arroway.app/support), or [open an issue](https://github.com/oaleviola/arroway-plugin/issues/new/choose) here.
+- **A problem.** Say where you use Arroway (Claude Code, Cowork, Codex, Grok Build or Gemini CLI), what you expected, and what happened instead. If an assistant showed you an error, paste it whole: the wording is what tells us where it came from. Write at [www.arroway.app/support](https://www.arroway.app/support), or [open an issue](https://github.com/oaleviola/arroway-plugin/issues/new/choose) here.
 - **An idea.** Same place. Tell us what you were trying to do, not only the feature you would add: the task is what lets us tell whether the idea is the right fix.
 - **A security problem.** Not a public issue. See [SECURITY.md](SECURITY.md).
 
@@ -34,7 +34,7 @@ Lo que ayuda es contárnoslo. Una persona lee cada mensaje.
 
 ### Qué ayuda
 
-- **Un problema.** Dinos dónde usas Arroway (Claude Code, Cowork, Codex, Cursor o Gemini CLI), qué esperabas y qué pasó en su lugar. Si un asistente te mostró un error, pégalo entero: la redacción es lo que nos dice de dónde viene. Escribe en [www.arroway.app/es/support](https://www.arroway.app/es/support), o [abre un issue](https://github.com/oaleviola/arroway-plugin/issues/new/choose) aquí.
+- **Un problema.** Dinos dónde usas Arroway (Claude Code, Cowork, Codex, Grok Build o Gemini CLI), qué esperabas y qué pasó en su lugar. Si un asistente te mostró un error, pégalo entero: la redacción es lo que nos dice de dónde viene. Escribe en [www.arroway.app/es/support](https://www.arroway.app/es/support), o [abre un issue](https://github.com/oaleviola/arroway-plugin/issues/new/choose) aquí.
 - **Una idea.** El mismo lugar. Cuéntanos qué intentabas hacer, no solo la función que añadirías: la tarea es lo que nos permite saber si la idea es el arreglo correcto.
 - **Un problema de seguridad.** No en un issue público. Mira [SECURITY.md](SECURITY.md).
 
@@ -58,7 +58,7 @@ O que ajuda é nos contar. Uma pessoa lê cada mensagem.
 
 ### O que ajuda
 
-- **Um problema.** Diga onde você usa a Arroway (Claude Code, Cowork, Codex, Cursor ou Gemini CLI), o que esperava e o que aconteceu no lugar. Se um assistente mostrou um erro, cole inteiro: o texto é o que nos diz de onde ele veio. Escreva em [www.arroway.app/pt-BR/support](https://www.arroway.app/pt-BR/support), ou [abra uma issue](https://github.com/oaleviola/arroway-plugin/issues/new/choose) aqui.
+- **Um problema.** Diga onde você usa a Arroway (Claude Code, Cowork, Codex, Grok Build ou Gemini CLI), o que esperava e o que aconteceu no lugar. Se um assistente mostrou um erro, cole inteiro: o texto é o que nos diz de onde ele veio. Escreva em [www.arroway.app/pt-BR/support](https://www.arroway.app/pt-BR/support), ou [abra uma issue](https://github.com/oaleviola/arroway-plugin/issues/new/choose) aqui.
 - **Uma ideia.** No mesmo lugar. Conte o que você tentava fazer, e não só a função que adicionaria: a tarefa é o que nos deixa saber se a ideia é o conserto certo.
 - **Um problema de segurança.** Não em uma issue pública. Veja o [SECURITY.md](SECURITY.md).
 

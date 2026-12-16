@@ -28,7 +28,7 @@ If the summary says `Run /reload-plugins to activate.`, run it. Then the person 
 
 The person does this, not you: Customize → Plugins (https://claude.ai/customize/plugins) → + → Add marketplace → `https://github.com/oaleviola/arroway-plugin` → install Arroway, then a new conversation. Use the marketplace rather than searching for Arroway on that screen: the marketplace always carries the published version.
 
-### Cursor
+### Grok Build
 
 Add `https://github.com/oaleviola/arroway-plugin` as a plugin marketplace, then install **arroway** from the plugin list. The sign-in opens in the browser the first time.
 
@@ -104,7 +104,7 @@ Si el resumen dice `Run /reload-plugins to activate.`, ejecútalo. Luego la pers
 
 Esto lo hace la persona, no tú: Personalizar → Plugins (https://claude.ai/customize/plugins) → + → Añadir marketplace → `https://github.com/oaleviola/arroway-plugin` → instalar Arroway, y después una conversación nueva. Usa el marketplace en vez de buscar Arroway en esa pantalla: el marketplace siempre trae la versión publicada.
 
-#### Cursor
+#### Grok Build
 
 Añade `https://github.com/oaleviola/arroway-plugin` como marketplace de plugins y luego instala **arroway** desde la lista de plugins. El inicio de sesión se abre en el navegador la primera vez.
 
@@ -180,7 +180,7 @@ Se o resumo disser `Run /reload-plugins to activate.`, rode. Depois a pessoa ent
 
 Quem faz é a pessoa, não você: Personalização → Plugins (https://claude.ai/customize/plugins) → + → Adicionar marketplace → `https://github.com/oaleviola/arroway-plugin` → instalar a Arroway, e depois uma conversa nova. Use o marketplace em vez de procurar Arroway nessa tela: o marketplace sempre traz a versão publicada.
 
-#### Cursor
+#### Grok Build
 
 Adicione `https://github.com/oaleviola/arroway-plugin` como marketplace de plugins e depois instale o **arroway** pela lista de plugins. O login abre no navegador na primeira vez.
 

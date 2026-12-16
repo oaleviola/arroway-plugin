@@ -6,6 +6,14 @@ What changed in each version of the Arroway plugin. Every version is also a [rel
 
 ## English
 
+### 0.1.61
+
+- **Cursor is now called Grok Build in everything the plugin says.** The tool changed its name on November 30. Nothing to reinstall: the folders and files it reads keep their names, and so does this package's manifest for it. Notes of earlier versions stay as they were written.
+
+### 0.1.60
+
+- **When you record your work, the stop now asks about the open handoffs it may have settled.** It is the same stop that already asked for the record, with one more question, asked once per handoff: closed with a note, or still open. The answer to a record also shows what each of those handoffs is about, not only its code. The server asks, so earlier versions ask too; this version updates the README.
+
 ### 0.1.59
 
 - **When Arroway's gate does not answer, the plugin now says so, once per session.** Before, a server that was down or refusing let the tool run with no word that the check "read before you write" had not happened. Now the first tool that runs without that check shows one line saying so, and that the check stays off for the rest of the session if the failure keeps up. Nothing is blocked: refusing every tool whenever the server hiccups would lock the session, so the plugin warns instead.
@@ -64,6 +72,14 @@ What changed in each version of the Arroway plugin. Every version is also a [rel
 
 ## Español
 
+### 0.1.61
+
+- **Cursor ahora se llama Grok Build en todo lo que dice el plugin.** La herramienta cambió de nombre el 30 de noviembre. No hay nada que reinstalar: las carpetas y los archivos que lee conservan su nombre, y también el manifiesto de este paquete para ella. Las notas de versiones anteriores quedan como se escribieron.
+
+### 0.1.60
+
+- **Cuando registras tu trabajo, la parada ahora pregunta por los relevos abiertos que pudo haber resuelto.** Es la misma parada que ya pedía el registro, con una pregunta más, una vez por relevo: cerrado con una nota, o sigue abierto. La respuesta al registro también muestra de qué trata cada relevo, no solo su código. Quien pregunta es el servidor, así que las versiones anteriores también preguntan; esta versión actualiza el README.
+
 ### 0.1.59
 
 - **Cuando la puerta de Arroway no responde, el plugin ahora lo dice, una vez por sesión.** Antes, un servidor caído o que rechazaba dejaba correr la herramienta sin avisar que la verificación "leer antes de escribir" no había ocurrido. Ahora la primera herramienta que corre sin esa verificación muestra una línea que lo dice, y que la verificación sigue apagada el resto de la sesión si la falla continúa. No se bloquea nada: rechazar toda herramienta cada vez que el servidor falle trabaría la sesión, así que el plugin avisa.
@@ -121,6 +137,14 @@ What changed in each version of the Arroway plugin. Every version is also a [rel
 - **Revisar el texto antes de publicar.** Antes de un acto que publica texto para otras personas — un pull request, un comentario, una release, un mensaje —, el plugin pide una vez una revisión contra lo que decidió tu equipo. Repetir el mismo acto sin revisar pasa con un aviso. Se puede desactivar en la configuración del plugin.
 
 ## Português
+
+### 0.1.61
+
+- **O Cursor agora se chama Grok Build em tudo o que o plugin diz.** A ferramenta mudou de nome em 30 de novembro. Não há nada para reinstalar: as pastas e os arquivos que ela lê continuam com o mesmo nome, e o manifesto deste pacote para ela também. As notas de versões antigas ficam como foram escritas.
+
+### 0.1.60
+
+- **Quando você registra o trabalho, a parada agora pergunta pelos bastões abertos que ele pode ter resolvido.** É a mesma parada que já pedia o registro, com uma pergunta a mais, uma vez por bastão: fechado com uma nota, ou segue aberto. A resposta ao registro também mostra do que trata cada bastão, e não só o código. Quem pergunta é o servidor, então versões anteriores também perguntam; esta versão atualiza o README.
 
 ### 0.1.59
 
