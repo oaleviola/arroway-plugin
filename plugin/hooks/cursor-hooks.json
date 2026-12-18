@@ -6,12 +6,6 @@
         "command": "node \"${CURSOR_PLUGIN_ROOT}/hooks/arroway-gate.mjs\" start"
       }
     ],
-    "beforeSubmitPrompt": [
-      {
-        "command": "node \"${CURSOR_PLUGIN_ROOT}/hooks/arroway-gate.mjs\" prompt",
-        "timeout": 10
-      }
-    ],
     "preToolUse": [
       {
         "command": "node \"${CURSOR_PLUGIN_ROOT}/hooks/arroway-gate.mjs\" pre",
@@ -33,7 +27,7 @@
     "stop": [
       {
         "command": "node \"${CURSOR_PLUGIN_ROOT}/hooks/arroway-gate.mjs\" stop",
-        "timeout": 700,
+        "timeout": 30,
         "loop_limit": null
       }
     ],

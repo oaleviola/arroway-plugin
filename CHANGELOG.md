@@ -6,6 +6,10 @@ What changed in each version of the Arroway plugin. Every version is also a [rel
 
 ## English
 
+### 0.1.62
+
+- **The cockpit is gone from the plugin.** The plugin no longer reports your sessions, no longer holds a stop to wait for a message, no longer rings a bell to wake a session, and no longer relays permission decisions: the hooks and the Codex helper (`bin/arroway-codex-bell.mjs`) that did that are removed. Reading before the first change, checking before publishing and recording before you end a turn work exactly as before. Updating is optional: an older version keeps working, and the parts that talked to the cockpit simply get no answer.
+
 ### 0.1.61
 
 - **Cursor is now called Grok Build in everything the plugin says.** The tool changed its name on November 30. Nothing to reinstall: the folders and files it reads keep their names, and so does this package's manifest for it. Notes of earlier versions stay as they were written.
@@ -72,6 +76,10 @@ What changed in each version of the Arroway plugin. Every version is also a [rel
 
 ## Español
 
+### 0.1.62
+
+- **El cockpit ya no está en el plugin.** El plugin ya no informa tus sesiones, no retiene una parada para esperar un mensaje, no toca el timbre para despertar una sesión y no transmite decisiones de permiso: se quitaron los hooks y el ayudante de Codex (`bin/arroway-codex-bell.mjs`) que hacían eso. Leer antes del primer cambio, comprobar antes de publicar y registrar antes de cerrar un turno funcionan igual que antes. Actualizar es opcional: una versión anterior sigue funcionando, y las partes que hablaban con el cockpit simplemente no reciben respuesta.
+
 ### 0.1.61
 
 - **Cursor ahora se llama Grok Build en todo lo que dice el plugin.** La herramienta cambió de nombre el 30 de noviembre. No hay nada que reinstalar: las carpetas y los archivos que lee conservan su nombre, y también el manifiesto de este paquete para ella. Las notas de versiones anteriores quedan como se escribieron.
@@ -137,6 +145,10 @@ What changed in each version of the Arroway plugin. Every version is also a [rel
 - **Revisar el texto antes de publicar.** Antes de un acto que publica texto para otras personas — un pull request, un comentario, una release, un mensaje —, el plugin pide una vez una revisión contra lo que decidió tu equipo. Repetir el mismo acto sin revisar pasa con un aviso. Se puede desactivar en la configuración del plugin.
 
 ## Português
+
+### 0.1.62
+
+- **O cockpit saiu do plugin.** O plugin não relata mais as suas sessões, não segura mais a parada para esperar uma mensagem, não toca mais a campainha para acordar uma sessão e não repassa mais decisões de permissão: saíram os ganchos e o ajudante do Codex (`bin/arroway-codex-bell.mjs`) que faziam isso. Ler antes da primeira mudança, conferir antes de publicar e registrar antes de encerrar um turno funcionam como antes. Atualizar é opcional: a versão anterior continua funcionando, e as partes que falavam com o cockpit simplesmente ficam sem resposta.
 
 ### 0.1.61
 
