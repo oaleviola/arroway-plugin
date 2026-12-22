@@ -6,6 +6,10 @@ What changed in each version of the Arroway plugin. Every version is also a [rel
 
 ## English
 
+### 0.1.63
+
+- **Grok Build is recognized as having the plugin.** The package now states its version in the connection, so Arroway stops asking people who already installed it in Grok Build to install it. Update the plugin and reconnect. Grok Build's agents window does not run plugin hooks, and the README now says so.
+
 ### 0.1.62
 
 - **The cockpit is gone from the plugin.** The plugin no longer reports your sessions, no longer holds a stop to wait for a message, no longer rings a bell to wake a session, and no longer relays permission decisions: the hooks and the Codex helper (`bin/arroway-codex-bell.mjs`) that did that are removed. Reading before the first change, checking before publishing and recording before you end a turn work exactly as before. Updating is optional: an older version keeps working, and the parts that talked to the cockpit simply get no answer.
@@ -76,6 +80,10 @@ What changed in each version of the Arroway plugin. Every version is also a [rel
 
 ## Español
 
+### 0.1.63
+
+- **Arroway reconoce el plugin en Grok Build.** El paquete declara ahora su versión en la conexión, así que Arroway deja de pedirle que lo instale a quien ya lo tiene en Grok Build. Actualiza el plugin y vuelve a conectar. La ventana de agentes de Grok Build no ejecuta hooks de plugins, y el README ahora lo dice.
+
 ### 0.1.62
 
 - **El cockpit ya no está en el plugin.** El plugin ya no informa tus sesiones, no retiene una parada para esperar un mensaje, no toca el timbre para despertar una sesión y no transmite decisiones de permiso: se quitaron los hooks y el ayudante de Codex (`bin/arroway-codex-bell.mjs`) que hacían eso. Leer antes del primer cambio, comprobar antes de publicar y registrar antes de cerrar un turno funcionan igual que antes. Actualizar es opcional: una versión anterior sigue funcionando, y las partes que hablaban con el cockpit simplemente no reciben respuesta.
@@ -145,6 +153,10 @@ What changed in each version of the Arroway plugin. Every version is also a [rel
 - **Revisar el texto antes de publicar.** Antes de un acto que publica texto para otras personas — un pull request, un comentario, una release, un mensaje —, el plugin pide una vez una revisión contra lo que decidió tu equipo. Repetir el mismo acto sin revisar pasa con un aviso. Se puede desactivar en la configuración del plugin.
 
 ## Português
+
+### 0.1.63
+
+- **A Arroway reconhece o plugin no Grok Build.** O pacote agora declara a própria versão na conexão, então a Arroway para de pedir a instalação a quem já o tem no Grok Build. Atualize o plugin e reconecte. A janela de agentes do Grok Build não roda hooks de plugin, e o README agora diz isso.
 
 ### 0.1.62
 

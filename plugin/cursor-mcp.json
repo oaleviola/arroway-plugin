@@ -2,7 +2,10 @@
   "mcpServers": {
     "arroway": {
       "type": "http",
-      "url": "https://www.arroway.app/api/mcp"
+      "url": "https://www.arroway.app/api/mcp",
+      "headers": {
+        "X-Arroway-Plugin": "0.1.63"
+      }
     }
   }
 }

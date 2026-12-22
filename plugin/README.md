@@ -69,6 +69,8 @@ Add this repository as a plugin marketplace in Grok Build, then install **arrowa
 
 Grok Build reads a different manifest from Claude Code (`.cursor-plugin/plugin.json`) and a different hook format (`hooks/cursor-hooks.json`). Both travel in this same package, over the same skill and the same pipe: one package, three clients, no fork.
 
+Grok Build's agents window does not run plugin hooks (checked in version 3.35.19). There the plugin brings the connection and the skill, and the gates that hold a change or a stop do not fire. They do run in the terminal agent.
+
 ## Connect — ChatGPT
 
 ChatGPT does not require a second manual package installation after you register the remote MCP server. Until the public Arroway plugin is approved, enable Developer mode, add the Arroway MCP URL, and complete OAuth; that registration creates the personal plugin in ChatGPT. After approval, use the public directory entry instead.
@@ -274,6 +276,8 @@ Añade este repositorio como marketplace de plugins en Grok Build y luego instal
 
 Grok Build lee un manifiesto distinto del de Claude Code (`.cursor-plugin/plugin.json`) y un formato de hooks distinto (`hooks/cursor-hooks.json`). Los dos viajan en este mismo paquete, sobre la misma skill y el mismo conducto: un paquete, tres clientes, sin fork.
 
+La ventana de agentes de Grok Build no ejecuta hooks de plugins (comprobado en la versión 3.35.19). Ahí el plugin trae la conexión y la skill, y las compuertas que retienen un cambio o un cierre no se disparan. En el agente de terminal sí se ejecutan.
+
 ### Conexión — ChatGPT
 
 ChatGPT no exige una segunda instalación manual del paquete después de que registres el servidor MCP remoto. Hasta que el plugin público de Arroway esté aprobado, activa el modo desarrollador, añade la URL del MCP de Arroway y completa el OAuth; ese registro crea el plugin personal dentro de ChatGPT. Después de la aprobación, usa la entrada del directorio público.
@@ -478,6 +482,8 @@ Adicione este repositório como marketplace de plugins no Grok Build e depois in
 **Nada para colar.** O pacote do Grok Build carrega o endereço da própria Arroway e faz você entrar pelo navegador na primeira vez que precisa: o Grok Build se registra sozinho, você aprova a conexão em seu próprio nome, e a memória que seu assistente escrever dali em diante leva o seu nome. Aqui um link de conexão seria pior, não melhor — é uma identidade morando dentro de um arquivo que um repositório pode acabar commitando.
 
 O Grok Build lê um manifesto diferente do Claude Code (`.cursor-plugin/plugin.json`) e um formato de hooks diferente (`hooks/cursor-hooks.json`). Os dois viajam neste mesmo pacote, sobre a mesma skill e o mesmo cano: um pacote, três clientes, sem fork.
+
+A janela de agentes do Grok Build não roda hooks de plugin (conferido na versão 3.35.19). Ali o plugin traz a conexão e a skill, e os portões que seguram uma mudança ou um encerramento não disparam. No agente de terminal eles rodam.
 
 ### Conexão — ChatGPT
 

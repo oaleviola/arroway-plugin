@@ -28,6 +28,8 @@ Add `https://github.com/oaleviola/arroway-plugin` as a plugin marketplace in Gro
 
 Nothing to paste here: the Grok Build package carries Arroway's own address and signs you in through the browser the first time it needs you. Approve the connection as yourself, and the memory your assistant writes from then on carries your name.
 
+Grok Build's agents window does not run plugin hooks (checked in version 3.35.19). There the plugin brings the connection and the skill, and the gates that hold a change or a stop do not fire. They do run in the terminal agent.
+
 ### Claude in the browser or on your phone
 
 You don't need this repository: add Arroway as a connector instead, from the same Connections page.
@@ -130,6 +132,8 @@ No hay nada que pegar, ni un conector aparte que instalar: el paquete lleva la c
 Añade `https://github.com/oaleviola/arroway-plugin` como marketplace de plugins en Grok Build y luego instala **arroway** desde la lista de plugins.
 
 Aquí tampoco hay nada que pegar: el paquete de Grok Build lleva la dirección de Arroway y te hace entrar por el navegador la primera vez que te necesita. Aprueba la conexión en tu propio nombre, y la memoria que tu asistente escriba desde entonces lleva tu nombre.
+
+La ventana de agentes de Grok Build no ejecuta hooks de plugins (comprobado en la versión 3.35.19). Ahí el plugin trae la conexión y la skill, y las compuertas que retienen un cambio o un cierre no se disparan. En el agente de terminal sí se ejecutan.
 
 #### Claude en el navegador o en el móvil
 
@@ -234,6 +238,8 @@ Adicione `https://github.com/oaleviola/arroway-plugin` como marketplace de plugi
 
 Aqui também não há nada para colar: o pacote do Grok Build carrega o endereço da própria Arroway e faz você entrar pelo navegador na primeira vez que precisa. Aprove a conexão em seu próprio nome, e a memória que seu assistente escrever dali em diante leva o seu nome.
 
+A janela de agentes do Grok Build não roda hooks de plugin (conferido na versão 3.35.19). Ali o plugin traz a conexão e a skill, e os portões que seguram uma mudança ou um encerramento não disparam. No agente de terminal eles rodam.
+
 #### Claude no navegador ou no celular
 
 Você não precisa deste repositório: adicione a Arroway como conector, pela mesma página de Conexões.
@@ -337,6 +343,8 @@ Rien à coller, et aucun connecteur séparé à installer : le paquet porte déj
 Ajoutez `https://github.com/oaleviola/arroway-plugin` comme marketplace de plugins dans Grok Build, puis installez **arroway** depuis la liste des plugins.
 
 Ici non plus, rien à coller : le paquet de Grok Build porte l’adresse d’Arroway et vous fait passer par le navigateur la première fois qu’il a besoin de vous. Approuvez la connexion en votre propre nom, et la mémoire que votre assistant écrira dès lors porte votre nom.
+
+La fenêtre d’agents de Grok Build n’exécute pas les hooks de plugin (vérifié dans la version 3.35.19). Là, le plugin apporte la connexion et la skill, et les contrôles qui retiennent une modification ou une fin de tour ne se déclenchent pas. Dans l’agent en terminal, ils s’exécutent.
 
 #### Claude dans le navigateur ou sur mobile
 
