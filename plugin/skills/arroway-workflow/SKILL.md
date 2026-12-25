@@ -1,6 +1,6 @@
 ---
 name: arroway-workflow
-description: How to work with Arroway, the team's shared memory. Use at the START of any task tied to a project — before planning, asserting, or changing anything — and again before you commit to a recommendation, and when the task ends. Triggers on any work inside a project the team tracks in Arroway.
+description: How to work with Arroway, the team's shared memory. Use at the START of any task tied to a project — before planning, asserting, or changing anything — and again before you commit to a recommendation, and when the task ends. Triggers on any work inside a project the team tracks in Arroway, and when the person asks to turn Arroway's gates on or off in Grok Build.
 ---
 
 # Working with Arroway
@@ -70,6 +70,18 @@ Every memory needs a `kill_condition`: what would kill it or force a review.
 An open handoff is served at the top of every read. If one is addressed to your user, take it — `arroway_claim` before you work on it, so parallel sessions do not duplicate the effort, and `arroway_close` alongside the `arroway_log` when it lands.
 
 Addressed to someone else? Only a human present in the conversation can decide to take it anyway. An autonomous session leaves it. Claim is a visible mark, never a lock: it stops nobody, and a stale claim is information.
+
+## Turning on the gates in Grok Build
+
+Only for Grok Build. Its agents window does not run a plugin's hooks, so there nothing holds a change until you read, asks for a check before you publish, or asks for the record at the end. The person's own hooks do run, and this plugin brings the script that adds Arroway's gates to them.
+
+It writes to the person's configuration, so it needs their yes in this conversation. Offer it once; if they decline, change nothing. When they accept, run this script. The plugin's folder is the one that holds `skills/`, where this file lives:
+
+`node "<plugin folder>/hooks/grok-build-setup.mjs"`
+
+It copies a launcher to `~/.cursor/hooks/arroway.mjs` and adds Arroway's entries to `~/.cursor/hooks.json`, keeping every other hook there. Tell the person what it printed, and that the gates start in the next new chat. Updating the plugin later is enough; there is nothing to run again. To turn the gates off, run the same script with `--remove`.
+
+If the script is not in that folder, this copy of the plugin is older than 0.1.64: ask them to update Arroway in Grok Build's plugin list first.
 
 ## What stays out
 

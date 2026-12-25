@@ -28,7 +28,7 @@ Add `https://github.com/oaleviola/arroway-plugin` as a plugin marketplace in Gro
 
 Nothing to paste here: the Grok Build package carries Arroway's own address and signs you in through the browser the first time it needs you. Approve the connection as yourself, and the memory your assistant writes from then on carries your name.
 
-Grok Build's agents window does not run plugin hooks (checked in version 3.35.19). There the plugin brings the connection and the skill, and the gates that hold a change or a stop do not fire. They do run in the terminal agent.
+Grok Build's agents window does not run plugin hooks (checked in version 3.36.4), so there the gates are turned on once, with your OK. In the first chat your agent offers to do it, or you ask: *turn on Arroway's gates*. It runs `hooks/grok-build-setup.mjs`, which copies a launcher to `~/.cursor/hooks/arroway.mjs` and adds Arroway's entries to `~/.cursor/hooks.json`, keeping every other hook you have there. Updating the plugin is enough afterwards, and running the script with `--remove` undoes it. The terminal agent runs the plugin's own hooks; with both in place, each gate still fires once.
 
 ### Claude in the browser or on your phone
 
@@ -133,7 +133,7 @@ Añade `https://github.com/oaleviola/arroway-plugin` como marketplace de plugins
 
 Aquí tampoco hay nada que pegar: el paquete de Grok Build lleva la dirección de Arroway y te hace entrar por el navegador la primera vez que te necesita. Aprueba la conexión en tu propio nombre, y la memoria que tu asistente escriba desde entonces lleva tu nombre.
 
-La ventana de agentes de Grok Build no ejecuta hooks de plugins (comprobado en la versión 3.35.19). Ahí el plugin trae la conexión y la skill, y las compuertas que retienen un cambio o un cierre no se disparan. En el agente de terminal sí se ejecutan.
+La ventana de agentes de Grok Build no ejecuta hooks de plugins (comprobado en la versión 3.36.4), así que ahí las compuertas se activan una vez, con tu permiso. En el primer chat tu agente se ofrece a hacerlo, o se lo pides: *activa las compuertas de Arroway*. Ejecuta `hooks/grok-build-setup.mjs`, que copia un lanzador en `~/.cursor/hooks/arroway.mjs` y añade las entradas de Arroway a `~/.cursor/hooks.json`, sin tocar los demás hooks que tengas ahí. Después basta con actualizar el plugin, y ejecutar el script con `--remove` lo deshace. El agente de terminal ejecuta los hooks del propio plugin; con los dos, cada compuerta sigue disparándose una sola vez.
 
 #### Claude en el navegador o en el móvil
 
@@ -238,7 +238,7 @@ Adicione `https://github.com/oaleviola/arroway-plugin` como marketplace de plugi
 
 Aqui também não há nada para colar: o pacote do Grok Build carrega o endereço da própria Arroway e faz você entrar pelo navegador na primeira vez que precisa. Aprove a conexão em seu próprio nome, e a memória que seu assistente escrever dali em diante leva o seu nome.
 
-A janela de agentes do Grok Build não roda hooks de plugin (conferido na versão 3.35.19). Ali o plugin traz a conexão e a skill, e os portões que seguram uma mudança ou um encerramento não disparam. No agente de terminal eles rodam.
+A janela de agentes do Grok Build não roda hooks de plugin (conferido na versão 3.36.4), então ali as travas são ligadas uma vez, com o seu ok. Na primeira conversa seu agente se oferece para fazer isso, ou você pede: *ligue as travas da Arroway*. Ele roda `hooks/grok-build-setup.mjs`, que copia um iniciador para `~/.cursor/hooks/arroway.mjs` e acrescenta as entradas da Arroway ao `~/.cursor/hooks.json`, sem mexer nos outros hooks que você tenha ali. Depois basta atualizar o plugin, e rodar o script com `--remove` desfaz tudo. O agente de terminal roda os hooks do próprio plugin; com os dois, cada trava continua disparando uma vez só.
 
 #### Claude no navegador ou no celular
 
@@ -344,7 +344,7 @@ Ajoutez `https://github.com/oaleviola/arroway-plugin` comme marketplace de plugi
 
 Ici non plus, rien à coller : le paquet de Grok Build porte l’adresse d’Arroway et vous fait passer par le navigateur la première fois qu’il a besoin de vous. Approuvez la connexion en votre propre nom, et la mémoire que votre assistant écrira dès lors porte votre nom.
 
-La fenêtre d’agents de Grok Build n’exécute pas les hooks de plugin (vérifié dans la version 3.35.19). Là, le plugin apporte la connexion et la skill, et les contrôles qui retiennent une modification ou une fin de tour ne se déclenchent pas. Dans l’agent en terminal, ils s’exécutent.
+La fenêtre d’agents de Grok Build n’exécute pas les hooks de plugin (vérifié dans la version 3.36.4) : là, les contrôles s’activent une fois, avec votre accord. Dans le premier chat, votre agent vous le propose, ou vous le lui demandez : *active les contrôles d’Arroway*. Il exécute `hooks/grok-build-setup.mjs`, qui copie un lanceur dans `~/.cursor/hooks/arroway.mjs` et ajoute les entrées d’Arroway à `~/.cursor/hooks.json`, sans toucher aux autres hooks que vous y avez. Ensuite, mettre à jour le plugin suffit, et exécuter le script avec `--remove` annule tout. L’agent en terminal exécute les hooks du plugin lui-même ; avec les deux, chaque contrôle ne se déclenche toujours qu’une fois.
 
 #### Claude dans le navigateur ou sur mobile
 

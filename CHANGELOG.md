@@ -6,6 +6,12 @@ What changed in each version of the Arroway plugin. Every version is also a [rel
 
 ## English
 
+### 0.1.64
+
+- **Arroway's gates can now run in Grok Build's agents window.** That window does not run a plugin's hooks, so the plugin brings a script that adds the gates to your own hooks, in `~/.cursor/hooks.json`. Your agent offers to turn them on once, and nothing is written without your yes. Every other hook you have there is kept, and `--remove` undoes it. Once they are on, updating the plugin is enough.
+- **In Grok Build's terminal agent, a gate fires once even when both places have it.** With the plugin's hooks and yours both in place, the same event reached the gate twice. The second one now stays quiet.
+- The connection header added in 0.1.63 is gone. It said the plugin was installed, not that its gates were running.
+
 ### 0.1.63
 
 - **Grok Build is recognized as having the plugin.** The package now states its version in the connection, so Arroway stops asking people who already installed it in Grok Build to install it. Update the plugin and reconnect. Grok Build's agents window does not run plugin hooks, and the README now says so.
@@ -80,6 +86,12 @@ What changed in each version of the Arroway plugin. Every version is also a [rel
 
 ## Español
 
+### 0.1.64
+
+- **Las compuertas de Arroway ya pueden funcionar en la ventana de agentes de Grok Build.** Esa ventana no ejecuta los hooks de un plugin, así que el plugin trae un script que añade las compuertas a tus propios hooks, en `~/.cursor/hooks.json`. Tu agente se ofrece a activarlas una vez, y nada se escribe sin tu sí. Los demás hooks que tengas ahí se conservan, y `--remove` lo deshace. Una vez activas, basta con actualizar el plugin.
+- **En el agente de terminal de Grok Build, una compuerta se dispara una sola vez aunque esté en los dos sitios.** Con los hooks del plugin y los tuyos a la vez, el mismo evento llegaba dos veces a la compuerta. Ahora el segundo se queda callado.
+- El encabezado de conexión añadido en la 0.1.63 desaparece. Decía que el plugin estaba instalado, no que sus compuertas estuvieran funcionando.
+
 ### 0.1.63
 
 - **Arroway reconoce el plugin en Grok Build.** El paquete declara ahora su versión en la conexión, así que Arroway deja de pedirle que lo instale a quien ya lo tiene en Grok Build. Actualiza el plugin y vuelve a conectar. La ventana de agentes de Grok Build no ejecuta hooks de plugins, y el README ahora lo dice.
@@ -153,6 +165,12 @@ What changed in each version of the Arroway plugin. Every version is also a [rel
 - **Revisar el texto antes de publicar.** Antes de un acto que publica texto para otras personas — un pull request, un comentario, una release, un mensaje —, el plugin pide una vez una revisión contra lo que decidió tu equipo. Repetir el mismo acto sin revisar pasa con un aviso. Se puede desactivar en la configuración del plugin.
 
 ## Português
+
+### 0.1.64
+
+- **As travas da Arroway agora podem rodar na janela de agentes do Grok Build.** Essa janela não roda os hooks de um plugin, então o plugin traz um script que acrescenta as travas aos seus próprios hooks, em `~/.cursor/hooks.json`. Seu agente se oferece para ligá-las uma vez, e nada é escrito sem o seu sim. Os outros hooks que você tenha ali ficam, e `--remove` desfaz tudo. Com elas ligadas, basta atualizar o plugin.
+- **No agente de terminal do Grok Build, cada trava dispara uma vez só mesmo estando nos dois lugares.** Com os hooks do plugin e os seus ao mesmo tempo, o mesmo evento chegava duas vezes ao portão. Agora o segundo fica calado.
+- O cabeçalho de conexão criado na 0.1.63 saiu. Ele dizia que o plugin estava instalado, não que as travas dele estavam rodando.
 
 ### 0.1.63
 

@@ -99,7 +99,7 @@ const MAX_TURN_OBSERVATIONS = 400;
  */
 const MAX_MESSAGE_TAIL = 1000;
 
-const PLUGIN_VERSION = "0.1.63";
+const PLUGIN_VERSION = "0.1.64";
 
 /**
  * A porta do portão é pública e única. Ela não é a URL de conexão: conexão
@@ -184,6 +184,48 @@ const saveTurn = (sessionId, valor) => saveJson(sessionFile("turns", sessionId),
  */
 const STALE_AFTER_MS = 2 * 24 * 60 * 60 * 1000;
 
+/**
+ * ARROW-534 — no Grok Build o mesmo evento pode chegar duas vezes.
+ *
+ * A janela de agentes só roda o que está no hooks.json da pessoa; o agente do terminal
+ * roda aquilo E os ganchos do plugin. Quem ligou as travas teria, no terminal, dois
+ * canos por ferramenta: duas aberturas, duas idas à rede e duas cobranças no fim.
+ *
+ * O primeiro que chega marca o evento e trabalha; o outro sai calado. Calar é liberar,
+ * e a recusa de um basta para o Grok Build barrar, então nada passa por causa disto.
+ * Evento sem identificador, ou marca que não se consegue gravar, roda: repetir é
+ * ruído, deixar de rodar é portão aberto.
+ */
+const DUPLICATE_WINDOW_MS = 15_000;
+
+function isDuplicate(mode, event) {
+  const deFerramenta = mode === "pre" || mode === "post";
+  if (!event.session_id || (deFerramenta && !event.tool_use_id)) return false;
+  // O `tool_use_id` sozinho não basta: ao gravar um arquivo, o Grok Build manda a leitura
+  // e a gravação com o MESMO id (medido em 2026.12.15), e a marca da leitura calaria a gravação.
+  const parte = deFerramenta
+    ? JSON.stringify([event.tool_use_id, event.tool_name, event.tool_input])
+    : mode === "stop"
+      ? `${event.generation_id ?? ""}:${event.loop_count ?? 0}`
+      : "";
+  const pasta = join(dataRoot(), "claims");
+  const file = join(pasta, createHash("sha256").update(`${event.session_id}\n${mode}\n${parte}`).digest("hex").slice(0, 32));
+  try {
+    mkdirSync(pasta, { recursive: true });
+    writeFileSync(file, "", { flag: "wx" });
+    return false;
+  } catch (erro) {
+    if (erro?.code !== "EEXIST") return false;
+  }
+  try {
+    if (Date.now() - statSync(file).mtimeMs < DUPLICATE_WINDOW_MS) return true;
+    writeFileSync(file, "");
+  } catch {
+    /* sem como conferir a idade: roda */
+  }
+  return false;
+}
+
 function endSession(sessionId) {
   try {
     const file = sessionFile("turns", sessionId);
@@ -192,7 +234,7 @@ function endSession(sessionId) {
     /* nada a recuperar */
   }
   const agora = Date.now();
-  for (const pasta of ["directives", "turns"]) {
+  for (const pasta of ["directives", "turns", "claims"]) {
     let nomes = [];
     try {
       nomes = readdirSync(join(dataRoot(), pasta));
@@ -736,8 +778,9 @@ async function main() {
   }
 
   const wireEvent = WIRE[mode];
-  let state = loadState(event.session_id);
   const harness = harnessOf(event);
+  if (harness === "cursor" && isDuplicate(mode, event)) return 0;
+  let state = loadState(event.session_id);
 
   // ARROW-444 — a referência da sessão nasce na abertura, aqui e sem rede, e só
   // no Cursor: é ela que liga a recusa ao aviso que o modelo já leu.

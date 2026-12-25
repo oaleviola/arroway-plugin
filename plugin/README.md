@@ -18,7 +18,7 @@ The plugin does not replace the MCP server — it wraps it. The server is still 
 | The pipe | `hooks/arroway-gate.mjs` | The only script that runs. It observes, asks the server, prints the answer and obeys it. It carries no rule and no wording of its own — see **What leaves your machine** below. |
 | Local observation | `hooks/clone-facts.mjs`, `hooks/norms-cache.mjs` | The two things only your machine can see or keep: the state of the git clones here, and the last delivered norms for this directory. Numbers and text, no judgement. |
 | MCP connection (OpenAI) | `codex-mcp.json` | Declares Arroway's public MCP endpoint so the directory can connect and scan it directly. |
-| Manifest, MCP and hooks (Grok Build) | `.cursor-plugin/plugin.json`, `cursor-mcp.json`, `hooks/cursor-hooks.json` | Grok Build reads its own manifest and its own hook format. Same skill, same pipe, no fork — and no link to paste: the address is Arroway's own and the identity comes from signing in. |
+| Manifest, MCP and hooks (Grok Build) | `.cursor-plugin/plugin.json`, `cursor-mcp.json`, `hooks/cursor-hooks.json`, `hooks/grok-build-setup.mjs`, `hooks/grok-build-launcher.mjs` | Grok Build reads its own manifest and its own hook format. Same skill, same pipe, no fork — and no link to paste: the address is Arroway's own and the identity comes from signing in. |
 
 ## Install — Claude Code
 
@@ -69,7 +69,7 @@ Add this repository as a plugin marketplace in Grok Build, then install **arrowa
 
 Grok Build reads a different manifest from Claude Code (`.cursor-plugin/plugin.json`) and a different hook format (`hooks/cursor-hooks.json`). Both travel in this same package, over the same skill and the same pipe: one package, three clients, no fork.
 
-Grok Build's agents window does not run plugin hooks (checked in version 3.35.19). There the plugin brings the connection and the skill, and the gates that hold a change or a stop do not fire. They do run in the terminal agent.
+Grok Build's agents window does not run plugin hooks (checked in version 3.36.4), so there the gates are turned on once, with your OK. In the first chat your agent offers to do it, or you ask: *turn on Arroway's gates*. It runs `hooks/grok-build-setup.mjs`, which copies a launcher to `~/.cursor/hooks/arroway.mjs` and adds Arroway's entries to `~/.cursor/hooks.json`, keeping every other hook you have there. Updating the plugin is enough afterwards, and running the script with `--remove` undoes it. The terminal agent runs the plugin's own hooks; with both in place, each gate still fires once.
 
 ## Connect — ChatGPT
 
@@ -225,7 +225,7 @@ El plugin no sustituye al servidor MCP — lo envuelve. El servidor sigue siendo
 | El conducto | `hooks/arroway-gate.mjs` | El único script que se ejecuta. Observa, le pregunta al servidor, imprime la respuesta y la obedece. No lleva ninguna regla ni redacción propia — mira **Qué sale de tu máquina**, más abajo. |
 | Observación local | `hooks/clone-facts.mjs`, `hooks/norms-cache.mjs` | Las dos cosas que solo tu máquina puede ver o guardar: el estado de los clones de git que hay aquí, y las últimas normas entregadas para este directorio. Números y texto, sin juicio. |
 | Conexión MCP (OpenAI) | `codex-mcp.json` | Declara el endpoint MCP público de Arroway para que el directorio lo conecte y lo analice directamente. |
-| Manifiesto, MCP y hooks (Grok Build) | `.cursor-plugin/plugin.json`, `cursor-mcp.json`, `hooks/cursor-hooks.json` | Grok Build lee su propio manifiesto y su propio formato de hooks. La misma skill, el mismo conducto, sin fork — y ningún enlace que pegar: la dirección es la de Arroway y la identidad viene de entrar. |
+| Manifiesto, MCP y hooks (Grok Build) | `.cursor-plugin/plugin.json`, `cursor-mcp.json`, `hooks/cursor-hooks.json`, `hooks/grok-build-setup.mjs`, `hooks/grok-build-launcher.mjs` | Grok Build lee su propio manifiesto y su propio formato de hooks. La misma skill, el mismo conducto, sin fork — y ningún enlace que pegar: la dirección es la de Arroway y la identidad viene de entrar. |
 
 ### Instalación — Claude Code
 
@@ -276,7 +276,7 @@ Añade este repositorio como marketplace de plugins en Grok Build y luego instal
 
 Grok Build lee un manifiesto distinto del de Claude Code (`.cursor-plugin/plugin.json`) y un formato de hooks distinto (`hooks/cursor-hooks.json`). Los dos viajan en este mismo paquete, sobre la misma skill y el mismo conducto: un paquete, tres clientes, sin fork.
 
-La ventana de agentes de Grok Build no ejecuta hooks de plugins (comprobado en la versión 3.35.19). Ahí el plugin trae la conexión y la skill, y las compuertas que retienen un cambio o un cierre no se disparan. En el agente de terminal sí se ejecutan.
+La ventana de agentes de Grok Build no ejecuta hooks de plugins (comprobado en la versión 3.36.4), así que ahí las compuertas se activan una vez, con tu permiso. En el primer chat tu agente se ofrece a hacerlo, o se lo pides: *activa las compuertas de Arroway*. Ejecuta `hooks/grok-build-setup.mjs`, que copia un lanzador en `~/.cursor/hooks/arroway.mjs` y añade las entradas de Arroway a `~/.cursor/hooks.json`, sin tocar los demás hooks que tengas ahí. Después basta con actualizar el plugin, y ejecutar el script con `--remove` lo deshace. El agente de terminal ejecuta los hooks del propio plugin; con los dos, cada compuerta sigue disparándose una sola vez.
 
 ### Conexión — ChatGPT
 
@@ -432,7 +432,7 @@ O plugin não substitui o servidor MCP — ele o embrulha. O servidor continua s
 | O cano | `hooks/arroway-gate.mjs` | O único script que roda. Ele observa, pergunta ao servidor, imprime a resposta e obedece. Não carrega regra nenhuma nem texto próprio — veja **O que sai da sua máquina**, mais abaixo. |
 | Observação local | `hooks/clone-facts.mjs`, `hooks/norms-cache.mjs` | As duas coisas que só a sua máquina consegue ver ou guardar: o estado dos clones de git que existem aqui, e as últimas normas entregues para este diretório. Números e texto, sem julgamento. |
 | Conexão MCP (OpenAI) | `codex-mcp.json` | Declara o endpoint MCP público da Arroway para que o diretório o conecte e o examine diretamente. |
-| Manifesto, MCP e hooks (Grok Build) | `.cursor-plugin/plugin.json`, `cursor-mcp.json`, `hooks/cursor-hooks.json` | O Grok Build lê manifesto próprio e formato de hooks próprio. A mesma skill, o mesmo cano, sem fork — e nenhum link para colar: o endereço é o da própria Arroway e a identidade vem de entrar. |
+| Manifesto, MCP e hooks (Grok Build) | `.cursor-plugin/plugin.json`, `cursor-mcp.json`, `hooks/cursor-hooks.json`, `hooks/grok-build-setup.mjs`, `hooks/grok-build-launcher.mjs` | O Grok Build lê manifesto próprio e formato de hooks próprio. A mesma skill, o mesmo cano, sem fork — e nenhum link para colar: o endereço é o da própria Arroway e a identidade vem de entrar. |
 
 ### Instalação — Claude Code
 
@@ -483,7 +483,7 @@ Adicione este repositório como marketplace de plugins no Grok Build e depois in
 
 O Grok Build lê um manifesto diferente do Claude Code (`.cursor-plugin/plugin.json`) e um formato de hooks diferente (`hooks/cursor-hooks.json`). Os dois viajam neste mesmo pacote, sobre a mesma skill e o mesmo cano: um pacote, três clientes, sem fork.
 
-A janela de agentes do Grok Build não roda hooks de plugin (conferido na versão 3.35.19). Ali o plugin traz a conexão e a skill, e os portões que seguram uma mudança ou um encerramento não disparam. No agente de terminal eles rodam.
+A janela de agentes do Grok Build não roda hooks de plugin (conferido na versão 3.36.4), então ali as travas são ligadas uma vez, com o seu ok. Na primeira conversa seu agente se oferece para fazer isso, ou você pede: *ligue as travas da Arroway*. Ele roda `hooks/grok-build-setup.mjs`, que copia um iniciador para `~/.cursor/hooks/arroway.mjs` e acrescenta as entradas da Arroway ao `~/.cursor/hooks.json`, sem mexer nos outros hooks que você tenha ali. Depois basta atualizar o plugin, e rodar o script com `--remove` desfaz tudo. O agente de terminal roda os hooks do próprio plugin; com os dois, cada trava continua disparando uma vez só.
 
 ### Conexão — ChatGPT
 
